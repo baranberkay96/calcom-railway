@@ -1,6 +1,6 @@
-# Cal.com 6.2 Scheduling Platform (Postgres, Scheduler): composer spec
+# Cal.com Scheduling Platform (Postgres, Scheduler): composer spec
 
-Listing name: **Cal.com 6.2 Scheduling Platform (Postgres, Scheduler)**
+Listing name: **Cal.com Scheduling Platform (Postgres, Scheduler)**
 Description (75 chars): Open-source Calendly alternative with booking reminders and an admin login.
 Category: Other. Icon: `https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/cal-com.svg`
 Repository: `baranberkay96/calcom-railway` (this folder is the repo root).

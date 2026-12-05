@@ -1,5 +1,5 @@
 {
-  "name": "Cal.com 6.2 Scheduling Platform (Postgres, Scheduler)",
+  "name": "Cal.com Scheduling Platform (Postgres, Scheduler)",
   "idSeed": "Cal.com 6.2 Scheduling Platform (Postgres, Scheduler)",
   "description": "Open-source Calendly alternative with booking reminders and an admin login.",
   "category": "Other",
